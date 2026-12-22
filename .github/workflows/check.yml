@@ -1,0 +1,22 @@
+name: Provider kit checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+          cache-dependency-path: tools/package-lock.json
+      - run: npm test
+      - run: npm ci --prefix tools --ignore-scripts
+      - run: npm run build
+      - run: node dist/eavefi-trigger.mjs --setup
+      - run: unzip -q dist/eavefi-provider-kit.zip -d dist && npm --prefix dist/eavefi-provider-kit test

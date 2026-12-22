@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "network": "mainnet",
+  "duration": 3600,
+  "blocks": [
+    {
+      "kind": "if",
+      "asset": "BTC",
+      "field": "mark",
+      "op": "ge",
+      "value": "1"
+    },
+    {
+      "kind": "then",
+      "asset": "ETH",
+      "ratio": 25,
+      "leverage": 1,
+      "limits": null
+    }
+  ]
+}

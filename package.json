@@ -1,0 +1,42 @@
+{
+  "name": "eavefi-provider-kit",
+  "version": "0.12.1",
+  "description": "Read-only eavefi provider CLI for HyperCore monitoring and HyperEVM simulation",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=24.14.0"
+  },
+  "bin": {
+    "eavefi-trigger": "./eavefi-trigger.mjs"
+  },
+  "exports": {
+    ".": "./eavefi-trigger.mjs",
+    "./watch": "./watch.mjs"
+  },
+  "files": [
+    "eavefi-trigger.mjs",
+    "onchain.mjs",
+    "factory.mjs",
+    "v1-pins.json",
+    "unified-pins.json",
+    "unified-monitor.mjs",
+    "conditions.mjs",
+    "markets.mjs",
+    "monitor.mjs",
+    "watch.mjs",
+    "protocol.mjs",
+    "examples/strategy.testnet.json",
+    "test/standalone.test.mjs",
+    ".nvmrc",
+    "examples/strategy.mainnet.json",
+    "docs/assets/header.svg"
+  ],
+  "scripts": {
+    "setup": "node eavefi-trigger.mjs --setup",
+    "start": "node eavefi-trigger.mjs --mainnet",
+    "example": "node eavefi-trigger.mjs --watch examples/strategy.mainnet.json",
+    "test": "node --test",
+    "build": "node tools/build.mjs"
+  }
+}
