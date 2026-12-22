@@ -4,7 +4,7 @@
 
 Watch spot and perpetual markets on HyperCore, discover V1 strategies on HyperEVM and simulate the next eligible action. The CLI runs without a wallet. It never signs messages or submits orders.
 
-**Provider Kit 0.12.1** · [V1 contracts](https://github.com/eaveofficialteam/contract) · [Deployment record](https://github.com/eaveofficialteam/contract/blob/main/releases/unified-999.json) · [Runtime fingerprints](unified-pins.json)
+**Provider Kit 0.12.1** · [V1 contracts](https://github.com/eaveprotocol/contract) · [Deployment record](https://github.com/eaveprotocol/contract/blob/main/releases/unified-999.json) · [Runtime fingerprints](unified-pins.json)
 
 ## First run
 
@@ -68,4 +68,4 @@ npm run build
 node dist/eavefi-trigger.mjs --setup
 ```
 
-The [source repository](https://github.com/eaveofficialteam/trigger) includes the build tools. The build produces a standalone CLI and `dist/eavefi-provider-kit.zip`. Only files on the release list enter the archive. Chain 998 fixtures support offline regression tests.
+The [source repository](https://github.com/eaveprotocol/trigger) includes the build tools. The build produces a standalone CLI and `dist/eavefi-provider-kit.zip`. Only files on the release list enter the archive. Chain 998 fixtures support offline regression tests.
